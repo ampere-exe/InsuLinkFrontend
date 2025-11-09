@@ -1,5 +1,3 @@
-*insulink
-*.wav
 # Logs
 logs
 *.log
@@ -11,7 +9,6 @@ lerna-debug.log*
 
 node_modules
 dist
-chunks/
 dist-ssr
 *.local
 
